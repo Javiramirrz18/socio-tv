@@ -1,0 +1,15 @@
+# firma y compilados
+*.keystore
+*.jks
+*.apk
+*.idsig
+build/
+*.log
+*.err
+# herramientas descargadas
+tools/
+adb/
+# fotos personales / de terceros
+fondos*/
+*.png
+*.jpg
