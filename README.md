@@ -65,4 +65,4 @@ Este proyecto se hizo con Claude Code sin usar ni crear skills.
 
 ## Estado
 
-La versión original quedó instalada en el TV. Esta copia cambia tres cosas (la clave y la IP ya no van escritas en el código, y la barra inicial tiene una app personal menos) y **no se ha vuelto a compilar**. El protector de pantalla quedó sin probar.
+La versión original quedó instalada en el TV. Esta copia cambia tres cosas (la clave y la IP ya no van escritas en el código, y la barra inicial tiene una app personal menos). Se compiló sin errores desde esta copia, pero no se volvió a instalar en el TV. El protector de pantalla quedó sin probar.
